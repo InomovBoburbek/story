@@ -1,0 +1,58 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.about{
+    padding: 80px 0 290px;
+
+    background-image: url("/assets/image/zoir2.svg");
+    background-repeat: no-repeat;
+    background-color: #4b306a;
+    background-position: bottom;
+}
+
+body{
+    background-color: #0e0a0a;
+}
+
+.about__wrapper{
+    text-align: center;
+}
+
+.about__avatar{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+
+
+    padding: 20px;
+    background-image: linear-gradient(-45deg, #DBA6F4 0%, #A981FE 100%);
+
+    margin-bottom: 42px;
+}
+
+
+
+
+.about__name{
+    width: 1100px;
+    margin: 0 auto;
+    font-size: 96px;
+    text-align: center;
+    line-height: 128px;
+    letter-spacing: 0px;
+    font-family: "Space Mono", monospace;
+
+
+        background: -webkit-linear-gradient(#DBA6F4, #A981FE);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+}
+
